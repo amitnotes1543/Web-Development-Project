@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Northstar College Event Registration</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 18px;
+      min-height: 100vh;
+      background: #f3f6f2;
+      color: #26352f;
+      font-family: Arial, sans-serif;
+    }
+
+    .page {
+      width: min(960px, 100%);
+      margin: 0 auto;
+    }
+
+    .hero {
+      min-height: 300px;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      overflow: hidden;
+      border-radius: 18px;
+      background:
+        linear-gradient(rgba(15, 45, 35, 0.56), rgba(15, 45, 35, 0.56)),
+        url("https://images.unsplash.com/photo-1763615834709-cd4b196980db?auto=format&fit=crop&fm=jpg&q=85&w=2000")
+        center 48% / cover;
+      text-align: center;
+    }
+
+    .hero-copy {
+      max-width: 680px;
+      padding: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      border-radius: 14px;
+      background: rgba(18, 48, 38, 0.42);
+    }
+
+    .eyebrow {
+      color: #dcebe1;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    h1 {
+      margin: 12px 0;
+      color: white;
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.1;
+    }
+
+    .hero-copy > p:last-child {
+      margin-bottom: 0;
+      color: white;
+      font-size: 16px;
+    }
+
+    .form-card {
+      max-width: 650px;
+      margin: 26px auto;
+      padding: 30px;
+      background: #fffefa;
+      border: 1px solid #dce2d8;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(23, 63, 53, 0.12);
+    }
+
+    .form-card h2 {
+      margin-top: 0;
+      color: #173f35;
+    }
+
+    .form-intro {
+      color: #65736a;
+    }
+
+    label,
+    legend {
+      color: #26352f;
+      font-size: 15px;
+      font-weight: bold;
+    }
+
+    .field {
+      margin: 18px 0;
+    }
+
+    .field input {
+      width: 100%;
+      margin-top: 7px;
+      padding: 12px;
+      color: #26352f;
+      background: white;
+      border: 1px solid #bdcbbf;
+      border-radius: 7px;
+      font: inherit;
+    }
+
+    input:focus {
+      outline: 3px solid #a9c4a9;
+      border-color: #286653;
+    }
+
+    fieldset {
+      margin: 20px 0;
+      padding: 15px;
+      border: 1px solid #dce2d8;
+      border-radius: 9px;
+    }
+
+    fieldset label,
+    .terms-label {
+      display: block;
+      margin: 10px 0;
+      font-weight: normal;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      accent-color: #286653;
+    }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 12px 18px;
+      border: 0;
+      border-radius: 7px;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    .submit-button {
+      background: #286653;
+      color: white;
+    }
+
+    .submit-button:hover {
+      background: #173f35;
+    }
+
+    .reset-button {
+      background: #e8eee7;
+      color: #26352f;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: #21633d;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 14px;
+      }
+
+      .hero {
+        min-height: 250px;
+        padding: 14px;
+      }
+
+      .hero-copy,
+      .form-card {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">COLLEGE CAMPUS EVENT</p>
+        <h1>Northstar College Event</h1>
+        <p>Join us for student talks, creative activities, and music.</p>
+      </div>
+    </header>
+
+    <main class="form-card">
+      <h2>Event Registration</h2>
+      <p class="form-intro">Fill in your details to register for the event.</p>
+
+      <form>
+        <div class="field">
+          <label for="name">Participant name *</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="field">
+          <label for="email">Email address *</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number *</label>
+          <input type="tel" id="phone" name="phone" required>
+        </div>
+
+        <div class="field">
+          <label for="dob">Date of birth *</label>
+          <input type="date" id="dob" name="dob" required>
+        </div>
+
+        <fieldset>
+          <legend>Choose an event category *</legend>
+          <label><input type="radio" name="category" value="technology" required> Technology</label>
+          <label><input type="radio" name="category" value="design"> Design</label>
+          <label><input type="radio" name="category" value="music"> Music</label>
+        </fieldset>
+
+        <label class="terms-label">
+          <input type="checkbox" name="terms" required>
+          I accept the event terms and conditions.
+        </label>
+
+        <div class="actions">
+          <button class="submit-button" type="submit">Submit registration</button>
+          <button class="reset-button" type="reset">Reset</button>
+        </div>
+      </form>
+
+      <a class="back-link" href="../index.html">← Back to all practicals</a>
+    </main>
+  </div>
+</body>
+</html>

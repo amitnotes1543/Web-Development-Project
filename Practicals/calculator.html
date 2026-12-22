@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Calculator | Web Lab</title>
+  <link rel="stylesheet" href="courses.css">
+  <script src="calculator.js" defer></script>
+</head>
+<body class="calculator-page">
+  <header class="calculator-header">
+    <p class="eyebrow">PRACTICAL 4 · JAVASCRIPT</p>
+    <h1>Simple Calculator</h1>
+    <p>A little tool for everyday calculations.</p>
+  </header>
+
+  <main class="calculator-card">
+    <p class="calculator-label">ENTER YOUR NUMBERS</p>
+
+    <label for="first">First number</label>
+    <input type="number" id="first" step="any" placeholder="e.g. 24">
+
+    <label for="second">Second number</label>
+    <input type="number" id="second" step="any" placeholder="e.g. 6">
+
+    <p class="calculator-label">CHOOSE AN OPERATION</p>
+    <div class="calculator-buttons">
+      <button type="button" data-operation="add" aria-label="Add">+</button>
+      <button type="button" data-operation="subtract" aria-label="Subtract">−</button>
+      <button type="button" data-operation="multiply" aria-label="Multiply">×</button>
+      <button type="button" data-operation="divide" aria-label="Divide">÷</button>
+    </div>
+
+    <section class="result-box" aria-live="polite">
+      <span class="calculator-label">YOUR RESULT</span>
+      <strong id="result">—</strong>
+      <p id="message"></p>
+    </section>
+
+    <a class="text-link" href="../index.html">← Back to all practicals</a>
+  </main>
+</body>
+</html>
